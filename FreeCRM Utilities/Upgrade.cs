@@ -2499,6 +2499,11 @@ public static class UpgradeTools
                         Target = "PartialClassMethod",
                         Parent = "public partial class DataAccess",
                     },
+                    new RequiredElementItem {
+                        Item = "private bool UserCanViewFileApp(DataObjects.FileStorage file, DataObjects.User CurrentUser)",
+                        Target = "PartialClassMethod",
+                        Parent = "public partial class DataAccess",
+                    },
                 },
             },
             new RequiredElement {
