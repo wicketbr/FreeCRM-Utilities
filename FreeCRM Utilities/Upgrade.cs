@@ -1764,6 +1764,16 @@ public static class UpgradeTools
                         Target = "PartialClassMethod",
                         Parent = "public static partial class Helpers",
                     },
+                    new RequiredElementItem { 
+                        Item = "public static bool AllowAnonymousAccessApp(string pagename)",
+                        Target = "PartialClassMethod",
+                        Parent = "public static partial class Helpers",
+                    },
+                    new RequiredElementItem { 
+                        Item = "public static string ApplicationDomain {",
+                        Target = "PartialClassMethod",
+                        Parent = "public static partial class Helpers",
+                    },
                     new RequiredElementItem {
                         Item = "public static List<DataObjects.Tag> AvailableTagListApp(DataObjects.TagModule? Module, List<Guid> ExcludeTags)",
                         Module = "Tags",
