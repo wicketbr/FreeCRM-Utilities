@@ -1770,6 +1770,11 @@ public static class UpgradeTools
                         Parent = "public static partial class Helpers",
                     },
                     new RequiredElementItem { 
+                        Item = "private static Dictionary<string, string> AppHeaders {",
+                        Target = "PartialClassMethod",
+                        Parent = "public static partial class Helpers",
+                    },
+                    new RequiredElementItem { 
                         Item = "public static string ApplicationDomain {",
                         Target = "PartialClassMethod",
                         Parent = "public static partial class Helpers",
