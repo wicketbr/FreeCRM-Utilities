@@ -2470,6 +2470,11 @@ public static class UpgradeTools
                         Parent = "public partial class DataAccess",
                     },
                     new RequiredElementItem {
+                        Item = "private async Task<DataObjects.User?> GetExistingUserApp(Guid TenantId, string Lookup, DataObjects.UserLookupType Type, bool AddIfNotFound = true)",
+                        Target = "PartialClassMethod",
+                        Parent = "public partial class DataAccess",
+                    },
+                    new RequiredElementItem {
                         Item = "private List<DataObjects.FilterColumn> GetFilterColumnsApp(string Type, string Position, DataObjects.Language Language, DataObjects.User? CurrentUser = null)",
                         Target = "PartialClassMethod",
                         Parent = "public partial class DataAccess",
