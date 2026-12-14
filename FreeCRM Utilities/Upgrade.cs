@@ -2485,6 +2485,11 @@ public static class UpgradeTools
                         Parent = "public partial class DataAccess",
                     },
                     new RequiredElementItem {
+                        Item = "private DataObjects.Tenant GetTenantApp(DataObjects.Tenant tenant, DataObjects.User? CurrentUser = null)",
+                        Target = "PartialClassMethod",
+                        Parent = "public partial class DataAccess",
+                    },
+                    new RequiredElementItem {
                         Item = "private async Task<DataObjects.DeletedRecords> GetDeletedRecordsApp(Guid TenantId, DataObjects.DeletedRecords deletedRecords)",
                         Target = "PartialClassMethod",
                         Parent = "public partial class DataAccess",
