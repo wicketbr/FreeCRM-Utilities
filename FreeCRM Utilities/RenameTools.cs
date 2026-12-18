@@ -82,6 +82,7 @@ public static class RenameTools
         RenameFolder("CRM.DataObjects", _newAppName + ".DataObjects");
         RenameFolder("CRM.EFModels", _newAppName + ".EFModels");
         RenameFolder("CRM.Plugins", _newAppName + ".Plugins");
+        RenameFolder("CRM.SharedTools", _newAppName + ".SharedTools");
 
         RenameFile(_newAppName + "/CRM.csproj", _newAppName + "/" + _newAppName + ".csproj");
         RenameFile(_newAppName + ".Client/CRM.Client.csproj", _newAppName + ".Client/" + _newAppName + ".Client.csproj");
@@ -89,6 +90,7 @@ public static class RenameTools
         RenameFile(_newAppName + ".DataObjects/CRM.DataObjects.csproj", _newAppName + ".DataObjects/" + _newAppName + ".DataObjects.csproj");
         RenameFile(_newAppName + ".EFModels/CRM.EFModels.csproj", _newAppName + ".EFModels/" + _newAppName + ".EFModels.csproj");
         RenameFile(_newAppName + ".Plugins/CRM.Plugins.csproj", _newAppName + ".Plugins/" + _newAppName + ".Plugins.csproj");
+        RenameFile(_newAppName + ".SharedTools/CRM.SharedTools.csproj", _newAppName + ".SharedTools/" + _newAppName + ".SharedTools.csproj");
     }
 
     public static void SetAppName(string newAppName)
@@ -143,6 +145,7 @@ public static class RenameTools
             sln = sln.Replace("6a6d9fb3-622f-40c9-965f-b6f91038dd08", Guid.NewGuid().ToString().ToUpper()); // CRM.Client
             sln = sln.Replace("fdef1d0b-1f49-4134-ad53-9650c5aba30a", Guid.NewGuid().ToString().ToUpper()); // CRM.DataAccess
             sln = sln.Replace("541b8602-5d22-4f20-a035-5ff11a50c62c", Guid.NewGuid().ToString().ToUpper()); // CRM.DataObjects
+            sln = sln.Replace("82e077c1-e9a3-47fb-b4c9-723deb4425d9", Guid.NewGuid().ToString().ToUpper()); // CRM.SharedTools
 
             sln = sln.Replace("CRM", _newAppName);
 
